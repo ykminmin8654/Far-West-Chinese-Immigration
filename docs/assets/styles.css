@@ -126,41 +126,8 @@ a { color: var(--accent); }
 .toc__list time { margin-left: auto; font-family: var(--mono); font-size: .72rem; color: var(--ink-soft); }
 
 /* ------------------------------------------------------------
-   STICKY TIMER BAR
+   Buttons (shared)
    ------------------------------------------------------------ */
-.timerbar {
-  position: sticky; top: 0; z-index: 50;
-  background: rgba(28,26,23,.96);
-  color: var(--paper);
-  backdrop-filter: blur(6px);
-  border-bottom: 3px solid var(--accent);
-}
-.timerbar__inner {
-  max-width: var(--maxw); margin: 0 auto;
-  padding: .55rem clamp(1rem, 4vw, 2rem);
-  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;
-}
-.timerbar__label {
-  font-family: var(--mono); font-size: .68rem; letter-spacing: .16em;
-  text-transform: uppercase; opacity: .7;
-}
-.timerbar__display { font-family: var(--mono); font-size: 1.05rem; font-variant-numeric: tabular-nums; }
-.timerbar__track {
-  position: relative; flex: 1 1 240px; height: 10px; min-width: 160px;
-  background: rgba(255,255,255,.14); border-radius: 999px; overflow: visible;
-}
-.timerbar__fill {
-  height: 100%; width: 0%;
-  background: linear-gradient(90deg, var(--ok), var(--gold) 70%, var(--accent));
-  border-radius: 999px; transition: width .25s linear;
-}
-.timerbar__marks span {
-  position: absolute; top: -3px; width: 2px; height: 16px;
-  background: rgba(255,255,255,.5);
-}
-.timerbar.is-over .timerbar__display { color: #ff6b6b; }
-.timerbar__controls { display: flex; gap: .4rem; }
-
 .btn {
   font: inherit; cursor: pointer; border-radius: 6px;
   border: 1px solid var(--accent); background: var(--accent); color: #fff;
@@ -359,10 +326,11 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2rem)
 }
 .artifact p { font-size: .85rem; margin: 0; }
 
-/* Checkpoint jump buttons */
+/* Checkpoint links */
 .checkpoint-list { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: .5rem; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
 .jump {
-  width: 100%; text-align: left; font: inherit; font-size: .85rem; cursor: pointer;
+  display: block; width: 100%; text-align: left; font: inherit; font-size: .85rem;
+  color: inherit; text-decoration: none;
   background: var(--paper-2); border: 1px solid var(--line); border-radius: 6px; padding: .5rem .7rem;
   font-family: var(--mono);
 }
@@ -386,7 +354,7 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2rem)
 }
 
 @media print {
-  .timerbar, .toc, .jump { display: none !important; }
+  .toc, .jump { display: none !important; }
   body { background: #fff; }
   .panel { break-inside: avoid; }
 }

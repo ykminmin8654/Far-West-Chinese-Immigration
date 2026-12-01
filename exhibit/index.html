@@ -47,24 +47,6 @@
   </nav>
 </header>
 
-<!-- ============================================================
-     TIMER BAR (sticky) — keeps the 10 minute limit visible
-     ============================================================ -->
-<div class="timerbar" role="region" aria-label="Presentation timer">
-  <div class="timerbar__inner">
-    <span class="timerbar__label">Time limit</span>
-    <span class="timerbar__display" id="timer-display">00:00 / 10:00</span>
-    <div class="timerbar__track" aria-hidden="true">
-      <div class="timerbar__fill" id="timer-fill"></div>
-      <div class="timerbar__marks" id="timer-marks"></div>
-    </div>
-    <div class="timerbar__controls">
-      <button type="button" id="timer-toggle" class="btn btn--sm">Start</button>
-      <button type="button" id="timer-reset" class="btn btn--sm btn--ghost">Reset</button>
-    </div>
-  </div>
-</div>
-
 <main id="exhibit">
 
   <!-- ==========================================================
@@ -564,12 +546,12 @@
       <article class="card card--wide">
         <h3>Timing Checkpoints</h3>
         <ol class="checkpoint-list">
-          <li><button type="button" class="jump" data-jump="60">End of Intro — 1:00</button></li>
-          <li><button type="button" class="jump" data-jump="180">End of History — 3:00</button></li>
-          <li><button type="button" class="jump" data-jump="300">End of Disadvantages — 5:00</button></li>
-          <li><button type="button" class="jump" data-jump="450">End of Successes — 7:30</button></li>
-          <li><button type="button" class="jump" data-jump="510">End of Failures — 8:30</button></li>
-          <li><button type="button" class="jump" data-jump="600">Close — 10:00</button></li>
+          <li><a class="jump" href="#section-2">End of Intro — 1:00</a></li>
+          <li><a class="jump" href="#section-3">End of History — 3:00</a></li>
+          <li><a class="jump" href="#section-4">End of Disadvantages — 5:00</a></li>
+          <li><a class="jump" href="#section-5">End of Successes — 7:30</a></li>
+          <li><a class="jump" href="#section-6">End of Failures — 8:30</a></li>
+          <li><a class="jump" href="#appendix">Close — 10:00</a></li>
         </ol>
         <p class="placeholder-text small" data-placeholder="text"><span class="ph">[PLACEHOLDER]</span> Hard stop policy, Q&amp;A handling, backup plan if over time.</p>
       </article>
